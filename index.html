@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#08111f">
+  <meta name="description" content="Sunny Kumar Verma — technology leader and industry speaker in software architecture, distributed systems, cloud-native engineering, IAM and AI.">
+  <title>Sunny Kumar Verma | Engineering, Architecture & Innovation</title>
+  <style>
+    :root{--bg:#07111f;--panel:#0d1b2d;--panel2:#10233a;--text:#edf4ff;--muted:#a7b7cc;--line:rgba(190,215,245,.14);--blue:#68a8ff;--cyan:#6ce5dc;--max:1160px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 80% 0%,rgba(37,103,174,.20),transparent 35%),var(--bg);color:var(--text);font:16px/1.65 Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+    a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 44px));margin:auto}
+    .nav{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}
+    .brand{font-weight:750;letter-spacing:.02em}.brand span{color:var(--cyan)}.navlinks{display:flex;gap:26px;color:var(--muted);font-size:14px}.navlinks a:hover{color:white}
+    .button{display:inline-flex;align-items:center;justify-content:center;padding:12px 18px;border-radius:9px;background:linear-gradient(110deg,#67a9ff,#67e0d6);color:#061322;font-weight:750;font-size:14px;box-shadow:0 10px 30px rgba(67,158,220,.16)}
+    .button.secondary{background:transparent;border:1px solid var(--line);color:var(--text);box-shadow:none}
+    .hero{padding:94px 0 82px;display:grid;grid-template-columns:1.35fr .65fr;gap:50px;align-items:center}
+    .eyebrow{color:var(--cyan);font-size:12px;font-weight:800;letter-spacing:.17em;text-transform:uppercase}
+    h1{font-size:clamp(44px,6.5vw,76px);line-height:1.03;letter-spacing:-.055em;margin:18px 0 22px;max-width:800px}
+    h1 em{font-style:normal;background:linear-gradient(100deg,#82baff,#75e6d9);-webkit-background-clip:text;background-clip:text;color:transparent}
+    .lead{font-size:19px;color:#c2d0e2;max-width:690px;line-height:1.7}
+    .hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+    .proof{display:flex;gap:24px;flex-wrap:wrap;margin-top:40px;color:var(--muted);font-size:13px}.proof strong{display:block;color:var(--text);font-size:22px;letter-spacing:-.03em}
+    .visual{position:relative;min-height:370px;border:1px solid var(--line);border-radius:24px;background:linear-gradient(145deg,rgba(25,58,91,.9),rgba(10,24,40,.9));overflow:hidden;padding:28px;display:flex;flex-direction:column;justify-content:space-between}
+    .orb{position:absolute;width:260px;height:260px;border-radius:50%;right:-70px;top:-65px;background:radial-gradient(circle at 35% 35%,rgba(108,229,220,.7),rgba(69,135,219,.08) 65%,transparent 70%);filter:blur(2px)}
+    .visual-label{position:relative;color:#b9cbe0;font-size:12px;letter-spacing:.14em;text-transform:uppercase}
+    .monogram{position:relative;font-size:100px;font-weight:850;letter-spacing:-.09em;line-height:1;color:#eaf4ff;text-shadow:0 12px 60px rgba(88,178,255,.22)}
+    .visual-bottom{position:relative;border-top:1px solid var(--line);padding-top:18px;color:#c2d0e2;font-size:14px}
+    section{padding:76px 0;border-top:1px solid var(--line)}.section-head{max-width:720px;margin-bottom:32px}
+    h2{font-size:clamp(30px,4vw,43px);line-height:1.15;letter-spacing:-.04em;margin:10px 0 14px}
+    .sub{color:var(--muted);font-size:17px;margin:0}
+    .about-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:46px}.about-copy p{color:#c2d0e2;margin:0 0 16px}
+    .quote{border-left:2px solid var(--cyan);padding:20px 24px;background:rgba(108,229,220,.055);border-radius:0 14px 14px 0;color:#d9e8f7;font-size:20px;line-height:1.5}
+    .stats{display:grid;grid-template-columns:1fr 1fr;gap:12px}.stat{padding:22px;border:1px solid var(--line);border-radius:14px;background:rgba(15,34,55,.7)}.stat strong{font-size:27px;display:block}.stat span{color:var(--muted);font-size:13px}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.card{padding:24px;border:1px solid var(--line);border-radius:16px;background:linear-gradient(145deg,rgba(17,39,63,.82),rgba(10,24,40,.72));min-height:190px}
+    .num{color:var(--cyan);font-size:12px;font-weight:800;letter-spacing:.12em}.card h3{font-size:19px;line-height:1.3;margin:13px 0 9px}.card p{margin:0;color:var(--muted);font-size:14px}
+    .tags{display:flex;gap:9px;flex-wrap:wrap}.tag{border:1px solid var(--line);border-radius:999px;padding:9px 13px;color:#d0deee;background:rgba(17,39,63,.55);font-size:13px}
+    .topics{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}.topic{display:flex;gap:18px;padding:22px;border:1px solid var(--line);border-radius:15px;background:rgba(15,34,55,.55)}.topic .n{color:var(--cyan);font-weight:800;font-size:13px;padding-top:3px}.topic h3{margin:0 0 6px;font-size:18px}.topic p{margin:0;color:var(--muted);font-size:14px}
+    .formats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.format{padding:20px;border:1px solid var(--line);border-radius:14px}.format h3{margin:0 0 7px;font-size:17px}.format p{margin:0;color:var(--muted);font-size:14px}
+    .cta{padding:44px;border:1px solid rgba(108,229,220,.25);border-radius:22px;background:linear-gradient(120deg,rgba(34,87,129,.4),rgba(16,46,62,.55));display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .cta h2{margin:0 0 10px}.cta p{margin:0;color:#c3d4e7}.contactline{color:var(--muted);font-size:14px;margin-top:20px}
+    footer{padding:28px 0;color:#8193aa;font-size:13px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+    .mobile-note{display:none}
+    @media(max-width:850px){.hero{grid-template-columns:1fr;padding-top:66px}.visual{min-height:250px}.monogram{font-size:76px}.about-grid{grid-template-columns:1fr}.cards{grid-template-columns:repeat(2,1fr)}.navlinks{gap:13px}}
+    @media(max-width:600px){.wrap{width:min(var(--max),calc(100% - 32px))}.nav{height:auto;padding:18px 0;align-items:flex-start}.navlinks{display:none}.hero{padding:56px 0}.lead{font-size:17px}.proof{gap:18px}.cards,.topics,.formats{grid-template-columns:1fr}.cta{padding:26px;align-items:flex-start;flex-direction:column}section{padding:58px 0}.mobile-note{display:block;color:#f4cf8b;font-size:12px;margin-top:18px}}
+  </style>
+</head>
+<body>
+  <header class="wrap nav">
+    <a class="brand" href="#home">SUNNY <span>VERMA</span></a>
+    <nav class="navlinks" aria-label="Main navigation">
+      <a href="#about">About</a><a href="#expertise">Expertise</a><a href="#speaking">Speaking</a><a href="#engage">Engage</a>
+    </nav>
+    <a class="button" href="#contact">Invite me</a>
+  </header>
+
+  <main>
+    <div class="wrap hero" id="home">
+      <div>
+        <div class="eyebrow">Industry Speaker · Technology Leader</div>
+        <h1>I BUILD BEYOND CODE.<br><em>I THINK BEYOND SYSTEMS.</em><br>I ENGINEER WHAT'S NEXT.</h1>
+        <p class="lead">I help turn complex technology into practical understanding — sharing lessons from 14+ years in software engineering, architecture, distributed systems, cloud-native platforms and emerging AI.</p>
+        <div class="hero-actions">
+          <a class="button" href="#contact">Invite me to speak ↗</a>
+          <a class="button secondary" href="#speaking">Explore my sessions</a>
+        </div>
+        <div class="proof">
+          <div><strong>14+</strong>Years in technology</div>
+          <div><strong>6</strong>Signature session themes</div>
+          <div><strong>Online + On-site</strong>Engagement formats</div>
+        </div>
+      </div>
+      <aside class="visual" aria-label="Sunny Verma portfolio monogram">
+        <div class="orb"></div>
+        <div class="visual-label">Software · Systems · Scale</div>
+        <div class="monogram">SV<span style="color:#6ce5dc">.</span></div>
+        <div class="visual-bottom">Connecting industry practice with the next generation of engineers.</div>
+      </aside>
+    </div>
+
+    <section id="about">
+      <div class="wrap">
+        <div class="section-head"><div class="eyebrow">A little about my work</div><h2>Real-world engineering, explained with clarity.</h2></div>
+        <div class="about-grid">
+          <div class="about-copy">
+            <p>Technology is not just about writing code. It is about understanding problems, making architectural decisions, building reliable systems, and delivering solutions that work at scale.</p>
+            <p>Across 14+ years in software engineering, I have worked on enterprise technology and platform challenges spanning software architecture, backend engineering, cloud-native systems, identity and access management, and AI-enabled applications.</p>
+            <p>My professional experience includes roles at JumpCloud, Samsung Research and other technology organisations. I enjoy translating practical engineering experience into useful learning for students, early-career developers and technology communities.</p>
+            <div class="quote">“Help students think beyond assignments, understand real engineering challenges, and become better problem-solvers.”</div>
+          </div>
+          <div class="stats">
+            <div class="stat"><strong>14+</strong><span>Years of professional experience</span></div>
+            <div class="stat"><strong>5</strong><span>Core technology domains</span></div>
+            <div class="stat"><strong>6</strong><span>Signature talk themes</span></div>
+            <div class="stat"><strong>2</strong><span>Online and in-person formats</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="expertise">
+      <div class="wrap">
+        <div class="section-head"><div class="eyebrow">Technical focus</div><h2>Where I work and what I speak about.</h2><p class="sub">A practical mix of foundational engineering and modern platform technologies.</p></div>
+        <div class="cards">
+          <article class="card"><div class="num">01 / ARCHITECTURE</div><h3>Software Architecture & System Design</h3><p>System design, architecture patterns, technical trade-offs, scalability and resilience.</p></article>
+          <article class="card"><div class="num">02 / DISTRIBUTED SYSTEMS</div><h3>Backend & Event-Driven Engineering</h3><p>Microservices, Java, Go, Kafka, CloudEvents, messaging and service integration.</p></article>
+          <article class="card"><div class="num">03 / CLOUD NATIVE</div><h3>Cloud & Platform Engineering</h3><p>AWS, Google Cloud, Docker, Kubernetes, API gateways and platform foundations.</p></article>
+          <article class="card"><div class="num">04 / SECURITY</div><h3>Identity & Access Management</h3><p>IAM, Keycloak, authentication, authorisation, API security and identity platforms.</p></article>
+          <article class="card"><div class="num">05 / EMERGING TECH</div><h3>Generative AI & AI Applications</h3><p>LLMs, AI agents, LangChain, ChatGPT APIs and Model Context Protocol (MCP).</p></article>
+          <article class="card"><div class="num">06 / ENGINEERING CULTURE</div><h3>Technical Leadership</h3><p>Engineering influence, architecture reviews, technical decision-making and mentorship.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="speaking">
+      <div class="wrap">
+        <div class="section-head"><div class="eyebrow">Signature sessions</div><h2>Talks that connect concepts to practice.</h2><p class="sub">Sessions can be adapted to the audience, academic level, event theme and available time.</p></div>
+        <div class="topics">
+          <article class="topic"><div class="n">01</div><div><h3>Beyond Coding: The Journey to Software Architecture</h3><p>How engineers grow from implementing features to designing systems, making technical decisions and influencing outcomes.</p></div></article>
+          <article class="topic"><div class="n">02</div><div><h3>Designing Systems That Scale</h3><p>A practical introduction to distributed architecture, microservices, messaging, scalability and reliability.</p></div></article>
+          <article class="topic"><div class="n">03</div><div><h3>From Classroom to Production</h3><p>What changes when an academic project becomes a real application: quality, testing, deployment and operations.</p></div></article>
+          <article class="topic"><div class="n">04</div><div><h3>Building AI-Powered Applications</h3><p>How LLMs, GenAI, agents and modern frameworks can be applied to useful software experiences.</p></div></article>
+          <article class="topic"><div class="n">05</div><div><h3>Identity Is the New Security Perimeter</h3><p>Modern identity systems, authentication, authorisation, IAM and API security in cloud environments.</p></div></article>
+          <article class="topic"><div class="n">06</div><div><h3>The Staff Engineer Journey</h3><p>How senior engineers create impact through architecture, mentorship and technical leadership without relying on a managerial title.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="engage">
+      <div class="wrap">
+        <div class="section-head"><div class="eyebrow">Ways to collaborate</div><h2>Bring industry perspective to your campus or community.</h2></div>
+        <div class="formats">
+          <article class="format"><h3>Guest lectures</h3><p>Focused 45–60 minute talks with examples, discussion and Q&A.</p></article>
+          <article class="format"><h3>Technical workshops</h3><p>Interactive half-day or full-day learning on architecture, cloud, backend or AI.</p></article>
+          <article class="format"><h3>Hackathon mentoring & judging</h3><p>Mentor teams, review solutions and provide constructive technical feedback.</p></article>
+          <article class="format"><h3>Project & dissertation reviews</h3><p>Review problem statements, architecture, implementation choices and outcomes.</p></article>
+          <article class="format"><h3>Student mentorship</h3><p>Career conversations, engineering growth and industry-readiness guidance.</p></article>
+          <article class="format"><h3>Industry–academia collaboration</h3><p>Technical advisory, curriculum feedback and collaborative initiatives.</p></article>
+        </div>
+        <p class="contactline">Available for online and in-person engagements across India. Paid and voluntary opportunities considered.</p>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="wrap">
+        <div class="cta">
+          <div><div class="eyebrow">Let's connect</div><h2>Have a session, event or idea in mind?</h2><p>I'd be glad to explore how I can contribute to your students, institution or technology community.</p></div>
+          <a class="button" href="mailto:YOUR_EMAIL@example.com?subject=Speaking%20or%20Mentoring%20Invitation">Email me ↗</a>
+        </div>
+        <p class="contactline">Email: <strong>YOUR_EMAIL@example.com</strong> &nbsp;·&nbsp; LinkedIn: <strong>ADD_YOUR_LINKEDIN_URL</strong> &nbsp;·&nbsp; Location: Delhi NCR, India</p>
+        <p class="mobile-note">Before publishing: replace the email and LinkedIn placeholders with your actual contact details.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap"><span>© <span id="year"></span> Sunny Kumar Verma. All rights reserved.</span><span>Engineering · Architecture · Innovation</span></footer>
+  <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>
